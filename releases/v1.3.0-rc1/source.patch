@@ -1,0 +1,21 @@
+Source change for 1.3.0~rc1, applied on top of tba-dotfiles commit 99bfdfae6b73864c243815ad8438a2259640e7a9.
+Apply in tba-dotfiles with: git apply releases/v1.3.0-rc1/source.patch (from a checkout of this repo, path adjusted).
+
+diff --git a/VERSION b/VERSION
+--- a/VERSION
++++ b/VERSION
+@@ -1 +1 @@
+-1.3.0~beta9
++1.3.0~rc1
+diff --git a/dconf/desktop.ini b/dconf/desktop.ini
+--- a/dconf/desktop.ini
++++ b/dconf/desktop.ini
+@@ -13,7 +13,7 @@
+ theme-name='TBA'
+
+ [org/gnome/shell/extensions/user-theme]
+-name='TBA-Void-Black-Shell'
++name='TBA-Redline'
+
+ [org/gnome/TextEditor]
+ style-scheme='tba-void-black'
