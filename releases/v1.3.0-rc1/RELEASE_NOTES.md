@@ -46,7 +46,9 @@ initramfs of every kernel. Have a backup, the LUKS header off the machine and a 
   fallback kernel, removal of all five packages, reinstall.
 - Installable ISO (`packaging/build-iso.sh`) booted and installed in a VM with Secure Boot and encryption.
 - Container install and removal in Ubuntu 24.04 for every beta.
-- 1.3.0~rc1 itself: built on the ProBook (Zorin 18.2); defaults verified by an isolated schema compile.
+- 1.3.0~rc1 itself: built on the ProBook (Zorin 18.2); defaults verified by an isolated schema compile;
+  `packaging/test-install.sh` installs and removes all five in an Ubuntu 24.04 container (exit 0; GRUB theme
+  not applied in a container, as with beta 9).
 
 ## Known issues
 

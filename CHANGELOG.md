@@ -27,7 +27,7 @@ Not yet installed on real hardware; see the [release notes](releases/v1.3.0-rc1/
 - GTK 4: the icon grid in Files selects on the profile colour.
 - Installable ISO built without Cubic (`packaging/build-iso.sh`), tested in a VM.
 - Removal of all five packages tested in the VM.
-- Built, never published as a release; superseded by 1.3.0~rc1.
+- Published as pre-release `v1.3.0-beta9` on 2026-12-10; superseded by 1.3.0~rc1.
 
 ## 1.3.0~beta8 (2026-12-02)
 
