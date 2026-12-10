@@ -35,6 +35,7 @@ docs/install-runbook.md          per-machine install, reboot checklist, undo
 releases/<tag>/RELEASE_NOTES.md  body of the GitHub release
 releases/<tag>/SHA256SUMS        checksums of the attached packages
 releases/<tag>/source.patch      source changes on top of the named tba-dotfiles commit, if any
+releases/<tag>/publish.sh        creates the GitHub release with the packages (run after merge)
 ```
 
 Nothing in this repository may contain secrets, machine notes or files that are not TBA's own.
